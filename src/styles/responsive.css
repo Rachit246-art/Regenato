@@ -1,0 +1,41 @@
+/* Responsive breakpoints matching 1920, 1440, 1024, 768, 440, 375 */
+
+@media (max-width: 1024px) {
+  h2 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .page-banner__title {
+    font-size: 32px;
+    line-height: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  h2 {
+    font-size: 28px;
+    line-height: 35px;
+  }
+
+  .page-banner {
+    padding: 32px 0 28px;
+  }
+
+  .page-banner__title {
+    font-size: 26px;
+    line-height: 34px;
+  }
+}
+
+@media (max-width: 440px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  h2 {
+    font-size: 24px;
+    line-height: 31px;
+  }
+}
+

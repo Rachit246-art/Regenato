@@ -1,0 +1,49 @@
+.regenato-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.regenato-form__field input {
+  width: 100%;
+  padding: 12px 14px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  color: var(--color-heading);
+  background-color: var(--color-white);
+  border: 1px solid #d9d9d9;
+  border-radius: 2px;
+  outline: none;
+  transition: border-color var(--transition-fast);
+}
+
+.regenato-form__field input:focus {
+  border-color: var(--color-blue-dark);
+}
+
+.regenato-form__error {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 5px;
+  font-size: 13px;
+  color: var(--color-red);
+}
+
+.regenato-form__submit {
+  align-self: flex-start;
+  margin-top: 6px;
+}
+
+.regenato-form__success {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  background-color: #edf7ed;
+  border: 1px solid #b7dfb9;
+  border-radius: 3px;
+  color: #1e5b21;
+  font-size: 14px;
+}
+

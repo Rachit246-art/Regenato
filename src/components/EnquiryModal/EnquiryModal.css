@@ -1,0 +1,64 @@
+.enquiry-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  background-color: rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.enquiry-modal {
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  background-color: var(--color-white);
+  border-radius: 6px;
+  padding: 36px 32px 28px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.enquiry-modal__close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background-color: #f2f2f2;
+  color: var(--color-heading);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.enquiry-modal__title {
+  font-size: 24px;
+  line-height: 32px;
+  color: var(--color-heading);
+  margin-bottom: 8px;
+  padding-right: 28px;
+}
+
+.enquiry-modal__subtitle {
+  font-size: 15px;
+  color: var(--color-text);
+  margin: 0 0 20px;
+}
+
+.enquiry-modal__dismiss {
+  margin-top: 14px;
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 13px;
+  color: var(--color-text-muted);
+  text-decoration: underline;
+}
+
+.enquiry-modal__dismiss:hover {
+  color: var(--color-heading);
+}
+

@@ -1,0 +1,140 @@
+.hero-slider {
+  position: relative;
+  width: 100%;
+  background-color: var(--color-blue-dark);
+  overflow: hidden;
+}
+
+.hero-slide {
+  position: relative;
+  width: 100%;
+}
+
+.hero-slide__img {
+  width: 100%;
+  height: auto;
+  min-height: 320px;
+  max-height: 620px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-slide__cta-wrap {
+  position: absolute;
+  right: 12%;
+  bottom: 16%;
+  z-index: 5;
+}
+
+.hero-slide__enquire-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+  padding: 0 34px;
+  background-color: var(--color-red);
+  color: var(--color-white);
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  border: none;
+  border-radius: 30px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.hero-slide__enquire-btn:hover {
+  background-color: var(--color-red-hover);
+  transform: translateY(-2px);
+}
+
+.hero-slider__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: none;
+  background-color: rgba(0, 0, 0, 0.35);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color var(--transition-fast);
+}
+
+.hero-slider__arrow:hover {
+  background-color: var(--color-red);
+}
+
+.hero-slider__prev {
+  left: 18px;
+}
+
+.hero-slider__next {
+  right: 18px;
+}
+
+.hero-slider__pagination {
+  position: absolute;
+  bottom: 16px !important;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.hero-slider__pagination .swiper-pagination-bullet {
+  width: 11px;
+  height: 11px;
+  background: rgba(255, 255, 255, 0.55);
+  opacity: 1;
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.hero-slider__pagination .swiper-pagination-bullet-active {
+  background: var(--color-red);
+  transform: scale(1.2);
+}
+
+@media (max-width: 900px) {
+  .hero-slide__cta-wrap {
+    right: 6%;
+    bottom: 14%;
+  }
+
+  .hero-slide__enquire-btn {
+    height: 40px;
+    padding: 0 22px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 540px) {
+  .hero-slide__img {
+    min-height: 220px;
+  }
+
+  .hero-slide__cta-wrap {
+    right: 50%;
+    transform: translateX(50%);
+    bottom: 38px;
+  }
+
+  .hero-slide__enquire-btn {
+    height: 36px;
+    padding: 0 18px;
+    font-size: 13px;
+  }
+
+  .hero-slider__arrow {
+    width: 34px;
+    height: 34px;
+  }
+}
+
