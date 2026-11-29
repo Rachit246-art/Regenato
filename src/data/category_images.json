@@ -1,115 +1,115 @@
 {
   "products": [
-    "products/map.png",
-    "products/appilicators-400x544-copy.jpg",
-    "products/press-400x544-copy.jpg",
-    "products/cross.png",
-    "products/pull-tester-400x544-copy.jpg"
+    "products/map.webp",
+    "products/appilicators-400x544-copy.webp",
+    "products/press-400x544-copy.webp",
+    "products/cross.webp",
+    "products/pull-tester-400x544-copy.webp"
   ],
   "applicators": [
-    "products/SF-DIAL-Mechanical_400X373px.jpg",
-    "products/400X373px_0001_DP-Medium.jpg",
-    "products/400X373px_0002_Joint-Type.jpg",
-    "products/400X373px_0001_EF-Large-Mechanical.jpg"
+    "products/SF-DIAL-Mechanical_400X373px.webp",
+    "products/400X373px_0001_DP-Medium.webp",
+    "products/400X373px_0002_Joint-Type.webp",
+    "products/400X373px_0001_EF-Large-Mechanical.webp"
   ],
   "normal-chain-terminals": [
-    "https://regenato.com/wp-content/uploads/2022/03/new-1.jpg",
-    "https://regenato.com/wp-content/uploads/2022/03/new.jpg"
+    "https://regenato.com/wp-content/uploads/2022/03/new-1.webp",
+    "https://regenato.com/wp-content/uploads/2022/03/new.webp"
   ],
   "applicators__dial-type": [
-    "products/SF-DIAL-Mechanical_400X373px.jpg",
-    "products/EF-DIAL-Mechanical_400X373px.jpg",
-    "products/19-1.jpg",
-    "products/19-1.jpg"
+    "products/SF-DIAL-Mechanical_400X373px.webp",
+    "products/EF-DIAL-Mechanical_400X373px.webp",
+    "products/19-1.webp",
+    "products/19-1.webp"
   ],
   "spiral-dial-type": [
-    "products/SF-SPIRAL-Mechanical_400X373px.jpg",
-    "products/EF-SPIRAL-Mechanical_400X373px.jpg",
-    "products/SF-SPIRAL-Mechanical_400X373px.jpg",
-    "products/EF-SPIRAL-Mechanical_400X373px.jpg"
+    "products/SF-SPIRAL-Mechanical_400X373px.webp",
+    "products/EF-SPIRAL-Mechanical_400X373px.webp",
+    "products/SF-SPIRAL-Mechanical_400X373px.webp",
+    "products/EF-SPIRAL-Mechanical_400X373px.webp"
   ],
   "mechanical": [
-    "products/SF-EM-Type-Mechanical_400X373px.jpg",
-    "products/EF-EM-Type-Mechanical_400X373px.jpg"
+    "products/SF-EM-Type-Mechanical_400X373px.webp",
+    "products/EF-EM-Type-Mechanical_400X373px.webp"
   ],
   "pneumatic": [
-    "products/SF-Silver-Series-Pneumatic_400X373px.jpg",
-    "products/EF-Silver-Series-Pneumatic_400X373px.jpg"
+    "products/SF-Silver-Series-Pneumatic_400X373px.webp",
+    "products/EF-Silver-Series-Pneumatic_400X373px.webp"
   ],
   "loose-terminals": [
-    "products/400X373px_0000_LOOSE-SPIRAL.jpg",
-    "products/400X373px_0001_DP-Medium.jpg",
-    "products/400X373px_0002_DP-Large-Loose.jpg",
-    "products/400X373px_0005_Hex-Small.jpg",
-    "products/400X373px_0004_Hex-Medium.jpg",
-    "products/400X373px_0003_Hex-Large.jpg",
-    "products/400X373px_0006_Four-Edge-Die.jpg",
-    "products/400X373px_0007_Plug-Die.jpg"
+    "products/400X373px_0000_LOOSE-SPIRAL.webp",
+    "products/400X373px_0001_DP-Medium.webp",
+    "products/400X373px_0002_DP-Large-Loose.webp",
+    "products/400X373px_0005_Hex-Small.webp",
+    "products/400X373px_0004_Hex-Medium.webp",
+    "products/400X373px_0003_Hex-Large.webp",
+    "products/400X373px_0006_Four-Edge-Die.webp",
+    "products/400X373px_0007_Plug-Die.webp"
   ],
   "special-terminal": [
-    "products/400X373px_0001_Flag-Type.jpg",
-    "products/400X373px_0002_Joint-Type.jpg",
-    "products/400X373px_0003_Splice.jpg",
-    "products/400X373px_0004_Fuse-Terminal.jpg",
-    "products/400X373px_0000_Tape-terminal.jpg"
+    "products/400X373px_0001_Flag-Type.webp",
+    "products/400X373px_0002_Joint-Type.webp",
+    "products/400X373px_0003_Splice.webp",
+    "products/400X373px_0004_Fuse-Terminal.webp",
+    "products/400X373px_0000_Tape-terminal.webp"
   ],
   "extra-large-chain-terminals": [
-    "products/400X373px_0000_SF-Large-Mechanical.jpg",
-    "products/400X373px_0001_EF-Large-Mechanical.jpg"
+    "products/400X373px_0000_SF-Large-Mechanical.webp",
+    "products/400X373px_0001_EF-Large-Mechanical.webp"
   ],
   "crimping-press": [
-    "products/400X373px_0000_Layer-5.jpg",
-    "products/400X373px_0000_SCP-02-2.jpg",
-    "products/400X373px_0000_Layer-4.jpg"
+    "products/400X373px_0000_Layer-5.webp",
+    "products/400X373px_0000_SCP-02-2.webp",
+    "products/400X373px_0000_Layer-4.webp"
   ],
   "digital-crimping-press": [
-    "products/400X373px_0002_Layer-3.jpg",
-    "products/400X373px_0000_Layer-5-1.jpg",
-    "products/400X373px_0004_Layer-1.jpg",
-    "products/400X373px_0003_Layer-2.jpg",
-    "products/400X373px_0003_Layer-2.jpg"
+    "products/400X373px_0002_Layer-3.webp",
+    "products/400X373px_0000_Layer-5-1.webp",
+    "products/400X373px_0004_Layer-1.webp",
+    "products/400X373px_0003_Layer-2.webp",
+    "products/400X373px_0003_Layer-2.webp"
   ],
   "servo-crimping-press": [
-    "products/400X373px_0001_HCP-15.jpg",
-    "products/400X373px_0000_SCP-02.jpg",
-    "products/400X373px_0004_SCP-08.jpg",
-    "products/400X373px_0002_SCP-10.jpg",
-    "products/400X373px_0003_SCP-15.jpg"
+    "products/400X373px_0001_HCP-15.webp",
+    "products/400X373px_0000_SCP-02.webp",
+    "products/400X373px_0004_SCP-08.webp",
+    "products/400X373px_0002_SCP-10.webp",
+    "products/400X373px_0003_SCP-15.webp"
   ],
   "smart-crimping-press": [
-    "products/400X373px_0001_Layer-3.jpg",
-    "products/400X373px_0000_Layer-4-1.jpg",
-    "products/400X373px_0002_Layer-2.jpg",
-    "products/400X373px_0003_Layer-1.jpg"
+    "products/400X373px_0001_Layer-3.webp",
+    "products/400X373px_0000_Layer-4-1.webp",
+    "products/400X373px_0002_Layer-2.webp",
+    "products/400X373px_0003_Layer-1.webp"
   ],
   "cross-section": [
-    "products/CS01.jpg",
-    "products/CS01A.jpg"
+    "products/CS01.webp",
+    "products/CS01A.webp"
   ],
   "pull-testers": [
-    "products/400X373px_0000_SP01W-1.jpg",
-    "products/400X373px_0003_SP02W-1.jpg",
-    "products/400X373px_0005_SP03W-1.jpg",
-    "products/400X373px_0008_SP04W-1.jpg",
-    "products/400X373px_0002_SP05W-1.jpg"
+    "products/400X373px_0000_SP01W-1.webp",
+    "products/400X373px_0003_SP02W-1.webp",
+    "products/400X373px_0005_SP03W-1.webp",
+    "products/400X373px_0008_SP04W-1.webp",
+    "products/400X373px_0002_SP05W-1.webp"
   ],
   "50kg": [
-    "products/400X373px_0001_SP01N.jpg",
-    "products/400X373px_0000_SP01W.jpg"
+    "products/400X373px_0001_SP01N.webp",
+    "products/400X373px_0000_SP01W.webp"
   ],
   "100kg": [
-    "products/400X373px_0004_SP02N.jpg",
-    "products/400X373px_0003_SP02W.jpg"
+    "products/400X373px_0004_SP02N.webp",
+    "products/400X373px_0003_SP02W.webp"
   ],
   "200kg": [
-    "products/400X373px_0006_SP03N.jpg",
-    "products/400X373px_0005_SP03W.jpg",
-    "products/400X373px_0007_SP04N.jpg"
+    "products/400X373px_0006_SP03N.webp",
+    "products/400X373px_0005_SP03W.webp",
+    "products/400X373px_0007_SP04N.webp"
   ],
   "500kg": [
-    "products/400X373px_0008_SP04W.jpg"
+    "products/400X373px_0008_SP04W.webp"
   ],
   "1000kg": [
-    "products/400X373px_0002_SP05W.jpg"
+    "products/400X373px_0002_SP05W.webp"
   ]
 }

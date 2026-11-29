@@ -169,7 +169,7 @@ export default function HomePage() {
             <h2>Find your purpose and build relationships with a Regenato.</h2>
             <div className="home-cta__image-wrap">
               <img
-                src={getAsset('images/cutting.png')}
+                src={getAsset('images/cutting.webp')}
                 alt="Precision manufacturing at Regenato"
               />
             </div>

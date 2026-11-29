@@ -69,7 +69,7 @@ button {
 .page-banner {
   position: relative;
   background-color: var(--color-blue-dark);
-  background-image: url('../assets/images/banners/Applicators.jpg');
+  background-image: url('../assets/images/banners/Applicators.webp');
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;

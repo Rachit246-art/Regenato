@@ -38,7 +38,7 @@ export default function Footer() {
 
           <div className="site-footer__col site-footer__brand">
             <img
-              src={getAsset('logos/footer-logo.png')}
+              src={getAsset('logos/footer-logo.webp')}
               alt="Regenato Logo"
               className="site-footer__logo"
             />

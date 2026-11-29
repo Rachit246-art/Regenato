@@ -37,12 +37,12 @@ export default function ProductDetailPage({ slug }) {
   const hubConfig = CATEGORY_CONFIG[product.category];
   const related = getRelatedProducts(product, 4);
   const bannerMap = {
-    'crimping-press': 'images/banners/Crimping-press.jpg',
-    'cross-section': 'images/banners/Cross-Section.jpg',
-    'pull-testers': 'images/banners/Pull-Tester.jpg',
-    applicators: 'images/banners/Applicators.jpg',
+    'crimping-press': 'images/banners/Crimping-press.webp',
+    'cross-section': 'images/banners/Cross-Section.webp',
+    'pull-testers': 'images/banners/Pull-Tester.webp',
+    applicators: 'images/banners/Applicators.webp',
   };
-  const bannerImg = bannerMap[product.category] || 'images/banners/Applicators.jpg';
+  const bannerImg = bannerMap[product.category] || 'images/banners/Applicators.webp';
 
   const subPath =
     product.subcategory === 'dial-type'

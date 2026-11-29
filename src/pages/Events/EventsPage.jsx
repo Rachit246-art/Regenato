@@ -9,7 +9,7 @@ export default function EventsPage() {
     <div className="events-page">
       <div
         className="page-banner"
-        style={{ backgroundImage: `url(${getAsset('images/banners/Events.jpg')})` }}
+        style={{ backgroundImage: `url(${getAsset('images/banners/Events.webp')})` }}
       >
         <div className="container page-banner__inner">
           <h1 className="page-banner__title">Events</h1>

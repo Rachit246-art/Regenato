@@ -25,7 +25,7 @@ export default function Header() {
       <div className="container site-header__inner">
         <Link to="/" className="site-header__logo" aria-label="Regenato Home">
           <img
-            src={getAsset('logos/new_logo4.png')}
+            src={getAsset('logos/new_logo4.webp')}
             alt="Regenato: Brand of Competent Crimping Machinery Pvt. Ltd."
           />
         </Link>

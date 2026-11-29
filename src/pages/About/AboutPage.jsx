@@ -13,7 +13,7 @@ export default function AboutPage() {
     <div className="about-page">
       <div
         className="page-banner about-page__banner"
-        style={{ backgroundImage: `url(${getAsset('images/banners/About.jpg')})` }}
+        style={{ backgroundImage: `url(${getAsset('images/banners/About.webp')})` }}
       >
         <div className="about-container">
           <h1 className="page-banner__title">About Us</h1>

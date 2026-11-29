@@ -17,12 +17,12 @@ export default function CategoryPage({ mode, categoryKey, subcategoryKey }) {
   const pageTitle = isHub ? hubConfig.title : subMeta.title;
   const sidebarItems = hubConfig ? hubConfig.sidebar : [];
   const bannerMap = {
-    'crimping-press': 'images/banners/Crimping-press.jpg',
-    'cross-section': 'images/banners/Cross-Section.jpg',
-    'pull-testers': 'images/banners/Pull-Tester.jpg',
-    applicators: 'images/banners/Applicators.jpg',
+    'crimping-press': 'images/banners/Crimping-press.webp',
+    'cross-section': 'images/banners/Cross-Section.webp',
+    'pull-testers': 'images/banners/Pull-Tester.webp',
+    applicators: 'images/banners/Applicators.webp',
   };
-  const bannerImg = bannerMap[hubKey] || 'images/banners/Applicators.jpg';
+  const bannerImg = bannerMap[hubKey] || 'images/banners/Applicators.webp';
 
   const cards = isHub
     ? hubConfig.items.map((item) => ({

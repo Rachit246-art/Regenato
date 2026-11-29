@@ -10,7 +10,7 @@ export default function ContactPage() {
     <div className="contact-page">
       <div
         className="page-banner"
-        style={{ backgroundImage: `url(${getAsset('images/banners/Contact.jpg')})` }}
+        style={{ backgroundImage: `url(${getAsset('images/banners/Contact.webp')})` }}
       >
         <div className="container page-banner__inner">
           <h1 className="page-banner__title">Contact</h1>

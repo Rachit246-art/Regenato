@@ -25,7 +25,7 @@ export default function FloatingActions() {
         className="floating-whatsapp"
         aria-label="Chat on WhatsApp"
       >
-        <img src={getAsset('icons/whatsapp.png')} alt="WhatsApp" />
+        <img src={getAsset('icons/whatsapp.webp')} alt="WhatsApp" />
       </a>
 
       {showTop && (

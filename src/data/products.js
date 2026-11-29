@@ -6,7 +6,7 @@ export const MAIN_CATEGORIES = [
   {
     slug: 'applicators',
     title: 'Applicators',
-    image: 'products/appilicators-400x544-copy.jpg',
+    image: 'products/appilicators-400x544-copy.webp',
     description:
       'Custom-built precision applicators for normal chain, loose, special, and extra-large chain terminals.',
     path: '/applicators/',
@@ -14,7 +14,7 @@ export const MAIN_CATEGORIES = [
   {
     slug: 'crimping-press',
     title: 'Crimping Press',
-    image: 'products/press-400x544-copy.jpg',
+    image: 'products/press-400x544-copy.webp',
     description:
       'Digital, Servo, and Smart bench-type semi-automatic crimping presses from 2 to 15 tons.',
     path: '/crimping-press/',
@@ -22,7 +22,7 @@ export const MAIN_CATEGORIES = [
   {
     slug: 'cross-section',
     title: 'Cross Section Lab',
-    image: 'products/cross.png',
+    image: 'products/cross.webp',
     description:
       'Complete crimp cross-section cutting, polishing, microscopy, and automated analysis systems.',
     path: '/cross-section/',
@@ -30,7 +30,7 @@ export const MAIN_CATEGORIES = [
   {
     slug: 'pull-testers',
     title: 'Pull Testers',
-    image: 'products/pull-tester-400x544-copy.jpg',
+    image: 'products/pull-tester-400x544-copy.webp',
     description:
       '32-bit microprocessor-based motorized pull testers from 50 kgf to 1000 kgf capacity.',
     path: '/pull-testers/',
@@ -59,43 +59,43 @@ export const CATEGORY_CONFIG = {
       {
         title: 'Dial Type',
         subtitle: 'Normal Chain Terminals',
-        image: 'products/SF-DIAL-Mechanical_400X373px.jpg',
+        image: 'products/SF-DIAL-Mechanical_400X373px.webp',
         path: '/applicators/dial-type/',
       },
       {
         title: 'Spiral Dial Type',
         subtitle: 'Normal Chain Terminals',
-        image: 'products/SF-SPIRAL-Mechanical_400X373px.jpg',
+        image: 'products/SF-SPIRAL-Mechanical_400X373px.webp',
         path: '/spiral-dial-type/',
       },
       {
         title: 'EM Type',
         subtitle: 'Normal Chain Terminals',
-        image: 'products/SF-EM-Type-Mechanical_400X373px.jpg',
+        image: 'products/SF-EM-Type-Mechanical_400X373px.webp',
         path: '/mechanical/',
       },
       {
         title: 'Silver Series',
         subtitle: 'Normal Chain Terminals',
-        image: 'products/SF-Silver-Series-Pneumatic_400X373px.jpg',
+        image: 'products/SF-Silver-Series-Pneumatic_400X373px.webp',
         path: '/pneumatic/',
       },
       {
         title: 'Loose Terminals',
         subtitle: 'Applicators',
-        image: 'products/400X373px_0001_DP-Medium.jpg',
+        image: 'products/400X373px_0001_DP-Medium.webp',
         path: '/loose-terminals/',
       },
       {
         title: 'Special Terminal',
         subtitle: 'Applicators',
-        image: 'products/400X373px_0002_Joint-Type.jpg',
+        image: 'products/400X373px_0002_Joint-Type.webp',
         path: '/special-terminal/',
       },
       {
         title: 'Extra Large Chain Terminals',
         subtitle: 'Applicators',
-        image: 'products/400X373px_0001_EF-Large-Mechanical.jpg',
+        image: 'products/400X373px_0001_EF-Large-Mechanical.webp',
         path: '/extra-large-chain-terminals/',
       },
     ],
@@ -117,19 +117,19 @@ export const CATEGORY_CONFIG = {
       {
         title: 'Digital Crimping Press',
         subtitle: 'Crimping Press',
-        image: 'products/400X373px_0000_Layer-5.jpg',
+        image: 'products/400X373px_0000_Layer-5.webp',
         path: '/digital-crimping-press/',
       },
       {
         title: 'Servo Crimping Press',
         subtitle: 'Crimping Press',
-        image: 'products/400X373px_0000_SCP-02-2.jpg',
+        image: 'products/400X373px_0000_SCP-02-2.webp',
         path: '/servo-crimping-press/',
       },
       {
         title: 'Smart Crimping Press',
         subtitle: 'Crimping Press',
-        image: 'products/400X373px_0000_Layer-4.jpg',
+        image: 'products/400X373px_0000_Layer-4.webp',
         path: '/smart-crimping-press/',
       },
     ],
@@ -153,31 +153,31 @@ export const CATEGORY_CONFIG = {
       {
         title: '50KG',
         subtitle: 'SP01N / SP01W',
-        image: 'products/400X373px_0000_SP01W-1.jpg',
+        image: 'products/400X373px_0000_SP01W-1.webp',
         path: '/50kg/',
       },
       {
         title: '100KG',
         subtitle: 'SP02N / SP02W',
-        image: 'products/400X373px_0003_SP02W-1.jpg',
+        image: 'products/400X373px_0003_SP02W-1.webp',
         path: '/100kg/',
       },
       {
         title: '200KG',
         subtitle: 'SP03N / SP03W',
-        image: 'products/400X373px_0005_SP03W-1.jpg',
+        image: 'products/400X373px_0005_SP03W-1.webp',
         path: '/200kg/',
       },
       {
         title: '500KG',
         subtitle: 'SP04N / SP04W',
-        image: 'products/400X373px_0008_SP04W-1.jpg',
+        image: 'products/400X373px_0008_SP04W-1.webp',
         path: '/500kg/',
       },
       {
         title: '1000KG',
         subtitle: 'SP05W',
-        image: 'products/400X373px_0002_SP05W-1.jpg',
+        image: 'products/400X373px_0002_SP05W-1.webp',
         path: '/1000kg/',
       },
     ],

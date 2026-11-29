@@ -12,7 +12,7 @@ export default function FaqsPage() {
     <div className="faqs-page">
       <div
         className="page-banner"
-        style={{ backgroundImage: `url(${getAsset('images/banners/FAQ.jpg')})` }}
+        style={{ backgroundImage: `url(${getAsset('images/banners/FAQ.webp')})` }}
       >
         <div className="container page-banner__inner">
           <h1 className="page-banner__title">FAQs</h1>
