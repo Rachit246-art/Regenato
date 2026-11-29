@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Phone, Mail, MapPin } from 'lucide-react';
+import { Phone, Mail, MapPin, ExternalLink } from 'lucide-react';
 import ContactForm from '../../components/ContactForm/ContactForm';
 import { CONTACT_INFO, FACTORY_LOCATIONS } from '../../data/navigation';
 import { getAsset } from '../../utils/assets';
@@ -87,7 +87,55 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+
+      <section className="contact-maps-section" aria-label="Factory Locations">
+        <div className="container">
+          <div className="contact-maps__header">
+            <span className="contact-eyebrow">OUR LOCATIONS</span>
+            <h2>Visit Our Manufacturing Units</h2>
+          </div>
+
+          <div className="contact-maps__grid">
+            {FACTORY_LOCATIONS.map((loc) => (
+              <div key={loc.id} className="contact-map-card">
+                <div className="contact-map-card__top">
+                  <div className="contact-map-card__meta">
+                    <span className="contact-map-card__pin">
+                      <MapPin size={18} />
+                    </span>
+                    <div>
+                      <h4>{loc.city}</h4>
+                      <p>{loc.address}</p>
+                    </div>
+                  </div>
+                  <a
+                    href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                      loc.mapQuery
+                    )}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="contact-map-card__dir"
+                  >
+                    Directions <ExternalLink size={14} />
+                  </a>
+                </div>
+
+                <div className="contact-map-card__frame">
+                  <iframe
+                    title={`${loc.city} Factory Location Map`}
+                    src={`https://maps.google.com/maps?q=${encodeURIComponent(
+                      loc.mapQuery
+                    )}&output=embed`}
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    allowFullScreen
+                  />
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
-
